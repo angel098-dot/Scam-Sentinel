@@ -1,0 +1,41 @@
+text,label,type
+"Your account has been suspended. Verify your KYC immediately by clicking http://bit.ly/kyc-update or your bank account will be blocked within 24 hours.",1,email
+"Congratulations! You have won a lottery prize of $1,000,000. Send your bank details and a processing fee to claim your reward now.",1,email
+"Urgent: unusual sign-in detected on your PayPal account. Confirm your password and card number at http://paypal-secure-login.xyz to restore access.",1,email
+"Dear customer, your income tax refund of Rs 45,000 is pending. Submit your debit card number and OTP to receive the refund today.",1,email
+"I am a prince with 25 million dollars stuck in a bank. Help me transfer the funds and you will receive 30 percent. Keep this confidential.",1,email
+"Your parcel could not be delivered. Pay a small customs fee of $2.99 at http://track-parcel.top/pay to reschedule delivery.",1,email
+"Final notice: your Netflix payment failed. Update your payment method now to avoid cancellation. Click here to login.",1,email
+"Work from home and earn $500 per day. No experience needed. Pay a registration fee of $50 via gift card to start immediately.",1,email
+"CEO here. I need you to buy ten Amazon gift cards urgently for a client and send me the codes. Do not discuss this with anyone.",1,email
+"Your electricity connection will be disconnected tonight due to unpaid bill. Call this number and share your UPI PIN to clear dues.",1,email
+"Hi team, the sprint review is moved to Thursday at 3 PM. Please update your tasks on the board before the meeting.",0,email
+"Your order #48213 has shipped and will arrive on Monday. You can track it from your account page.",0,email
+"Attached is the quarterly report for your review. Let me know if you have any questions or need changes before Friday.",0,email
+"Thanks for registering for the webinar on data engineering. The session starts at 11 AM, and a recording will be shared afterwards.",0,email
+"Reminder: your dentist appointment is scheduled for Tuesday at 10:30 AM. Reply to this email if you need to reschedule.",0,email
+"Happy birthday! We are planning lunch for you on Friday. Let us know your food preferences.",0,email
+"Your monthly statement is now available in the mobile app. No action is needed.",0,email
+"Can we catch up this week about the project roadmap? I am free Wednesday afternoon or Thursday morning.",0,email
+"Invoice 2291 for the design work is attached. Payment terms are 30 days as agreed in the contract.",0,email
+"The library book you reserved is ready for pickup. It will be held at the front desk for five days.",0,email
+"This is the bank security department. Your debit card is blocked. Please tell me the OTP you just received to unblock it immediately.",1,call
+"We are calling from the cyber crime police. A parcel in your name contains illegal items. You will be arrested unless you pay a fine today. Do not tell anyone.",1,call
+"Sir, your KYC is expired and your account will be frozen today. Install AnyDesk so our executive can update it remotely.",1,call
+"Congratulations, you have been selected for a free cruise holiday. Press one now and pay the booking fee with your credit card.",1,call
+"This is Microsoft technical support. Your computer has a virus. Allow remote access and pay 200 dollars in gift cards to fix it.",1,call
+"Hello, I am from the income tax department. You have unpaid tax and a warrant is issued. Transfer money now to avoid legal action.",1,call
+"Your electricity will be cut tonight. Pay the pending bill on this number through UPI right now, send the PIN to confirm.",1,call
+"Mom, I am in trouble, I lost my phone and I need you to send money urgently to this new account. Don't tell dad.",1,call
+"We offer a pre-approved loan with zero interest. Share your Aadhaar number, card details and OTP to receive it in minutes.",1,call
+"Your SIM card will be deactivated in two hours due to a verification failure. Press nine and share your Aadhaar number to continue.",1,call
+"Hi, this is Priya from the clinic confirming your appointment tomorrow at ten. Please call back if you need to change the time.",0,call
+"Hello, your food delivery is outside the gate. Could you come down to collect it please?",0,call
+"Hey, are we still meeting for dinner on Saturday? I booked a table at seven for four people.",0,call
+"Good morning, this is the courier. I will deliver your package between two and four this afternoon. Will someone be home?",0,call
+"Hi, it is the school office. The parent teacher meeting is scheduled for next Wednesday. Let us know if you can attend.",0,call
+"Hello sir, this is your bank branch calling to tell you the cheque book you requested is ready to collect during working hours.",0,call
+"Hi, I am calling about the apartment listing. Is it still available, and could I visit on Sunday morning?",0,call
+"Hey, just checking in. Mom said you caught a cold, do you need anything from the pharmacy?",0,call
+"Hello, this is the HR team. We would like to schedule your interview for Monday at eleven. Does that work for you?",0,call
+"Hi, the plumber here. I will reach your place in thirty minutes to fix the kitchen tap.",0,call
